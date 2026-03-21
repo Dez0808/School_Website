@@ -39,11 +39,11 @@ if (!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true) {
         * {
             margin: 0;
             padding: 0;
+            font-family: 'Arial', sans-serif;
             box-sizing: border-box;
         }
 
         body {
-            font-family: 'Poppins', sans-serif;
             line-height: 1.6;
             color: var(--text-color);
             background-color: var(--off-white);
@@ -82,7 +82,6 @@ if (!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true) {
         }
 
         .hero-title {
-            font-family: 'Cormorant Garamond', serif;
             font-size: 4rem;
             font-weight: 700;
             margin-bottom: 25px;
@@ -129,7 +128,6 @@ if (!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true) {
         }
 
         .section-title {
-            font-family: 'Cormorant Garamond', serif;
             font-size: 2.5rem;
             color: var(--primary-dark);
             margin-bottom: 20px;

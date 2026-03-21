@@ -38,7 +38,7 @@ session_start();
         }
 
         body {
-            font-family: 'Poppins', sans-serif;
+            font-family: 'Arial', sans-serif;
             line-height: 1.6;
             color: var(--text-color);
             background-color: var(--off-white);
@@ -77,7 +77,7 @@ session_start();
         }
 
         .hero-title {
-            font-family: 'Cormorant Garamond', serif;
+            font-family: 'Arial', serif;
             font-size: 4rem;
             font-weight: 700;
             margin-bottom: 25px;
@@ -179,7 +179,7 @@ session_start();
         }
 
         .card-title {
-            font-family: 'Cormorant Garamond', serif;
+            font-family: 'Arial', serif;
             margin: 20px 0 15px;
             font-size: 2.5rem;
             font-weight: 700;

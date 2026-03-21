@@ -98,10 +98,10 @@ $strand_colors = [
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            font-family: 'Arial';
         }
 
         body {
-            font-family: 'Poppins', sans-serif;
             line-height: 1.6;
             color: var(--text-color);
             background-color: var(--off-white);
@@ -131,7 +131,6 @@ $strand_colors = [
         }
 
         .hero-title {
-            font-family: 'Cormorant Garamond', serif;
             font-size: 3rem;
             font-weight: 700;
             margin-bottom: 15px;

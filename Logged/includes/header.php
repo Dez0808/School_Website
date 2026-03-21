@@ -19,10 +19,11 @@ if (isset($_SESSION['role']) && $_SESSION['role'] == 'admin') {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
+            font-family: 'Arial', sans-serif;
+
         }
 
         body {
-            font-family: 'Arial', sans-serif;
             line-height: 1.6;
             color: #333;
             background-color: #f0f2f5;
@@ -30,7 +31,6 @@ if (isset($_SESSION['role']) && $_SESSION['role'] == 'admin') {
 
         img {
             max-width: 100%;
-            height: auto;
         }
 
         /* Animations */
@@ -93,8 +93,7 @@ if (isset($_SESSION['role']) && $_SESSION['role'] == 'admin') {
         }
 
         .navbar img {
-            max-height: 80px;
-            height: auto;
+            height: 60px;
             transition: transform 0.3s ease;
         }
 

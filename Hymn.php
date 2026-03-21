@@ -36,7 +36,7 @@ session_start();
         }
 
         body {
-            font-family: 'Poppins', sans-serif;
+            font-family: 'Arial', sans-serif;
             line-height: 1.6;
             color: var(--text-color);
             background-color: var(--off-white);
@@ -67,7 +67,7 @@ session_start();
         }
 
         .hero-title {
-            font-family: 'Cormorant Garamond', serif;
+            font-family: 'Arial', serif;
             font-size: 3.5rem;
             font-weight: 700;
             margin-bottom: 20px;
@@ -148,7 +148,7 @@ session_start();
         }
 
         .section-title {
-            font-family: 'Cormorant Garamond', serif;
+            font-family: 'Arial', serif;
             font-size: 2.2rem;
             color: var(--primary-dark);
             margin-bottom: 20px;
@@ -196,7 +196,7 @@ session_start();
         }
 
         .hymn-title {
-            font-family: 'Cormorant Garamond', serif;
+            font-family: 'Arial', serif;
             font-size: 2.5rem;
             color: var(--primary-dark);
             margin-bottom: 15px;

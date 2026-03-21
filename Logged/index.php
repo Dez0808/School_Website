@@ -32,15 +32,6 @@ if (isset($_SESSION["loggedin"]) && $_SESSION["loggedin"] === true && isset($_SE
     <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
-        /*
- * Lagro High School - Chat Interface Styles
- * Designed to match school branding and existing pages
- */
-
-        /* Import Google Fonts */
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap');
-
-        /* Chat Interface Variables */
         :root {
             /* School color scheme */
             --primary: rgb(32, 91, 62);
@@ -58,7 +49,7 @@ if (isset($_SESSION["loggedin"]) && $_SESSION["loggedin"] === true && isset($_SE
             --off-white: #f8f9fa;
 
             /* Typography */
-            --font-heading: 'Cormorant Garamond', serif;
+            --font-heading: 'Arial';
             --font-body: 'Poppins', sans-serif;
 
             /* Spacing */

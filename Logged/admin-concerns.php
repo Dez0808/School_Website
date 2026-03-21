@@ -100,11 +100,11 @@ $result = $conn->query($query);
         * {
             margin: 0;
             padding: 0;
+            font-family: 'Arial', sans-serif;
             box-sizing: border-box;
         }
 
         body {
-            font-family: 'Poppins', sans-serif;
             line-height: 1.6;
             color: var(--text-color);
             background-color: var(--off-white);
@@ -119,7 +119,6 @@ $result = $conn->query($query);
         }
 
         .page-title {
-            font-family: 'Cormorant Garamond', serif;
             font-size: 2.5rem;
             color: var(--primary-dark);
             margin-bottom: 20px;
@@ -177,7 +176,6 @@ $result = $conn->query($query);
             padding: 10px 15px;
             border: 1px solid #ddd;
             border-radius: 8px;
-            font-family: 'Poppins', sans-serif;
             font-size: 0.95rem;
             transition: var(--transition);
         }
@@ -202,7 +200,6 @@ $result = $conn->query($query);
             border-radius: 8px;
             cursor: pointer;
             transition: var(--transition);
-            font-family: 'Poppins', sans-serif;
             font-weight: 500;
             height: 42px; /* Fixed height for alignment */
             display: flex;
@@ -375,7 +372,6 @@ $result = $conn->query($query);
         }
 
         .modal-title {
-            font-family: 'Cormorant Garamond', serif;
             font-size: 2rem;
             color: var(--primary-dark);
             margin-bottom: 20px;
@@ -428,7 +424,6 @@ $result = $conn->query($query);
             padding: 12px 15px;
             border: 1px solid #ddd;
             border-radius: 8px;
-            font-family: 'Poppins', sans-serif;
             font-size: 1rem;
             transition: var(--transition);
         }
@@ -457,7 +452,6 @@ $result = $conn->query($query);
             transition: var(--transition);
             border: none;
             cursor: pointer;
-            font-family: 'Poppins', sans-serif;
         }
 
         .modal-btn:hover {

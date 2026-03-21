@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Mar 18, 2026 at 02:08 AM
+-- Generation Time: Mar 21, 2026 at 12:48 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -108,17 +108,12 @@ CREATE TABLE `history` (
   `Strand` varchar(100) NOT NULL,
   `Purpose` varchar(100) NOT NULL,
   `Document` varchar(100) NOT NULL,
-  `Certificate` varchar(100) NOT NULL,
+  `Certificate` varchar(100) NOT NULL DEFAULT 'N/A',
+  `Request_Letter` varchar(100) NOT NULL,
+  `Guardian_id` varchar(100) NOT NULL,
   `Status` varchar(100) NOT NULL,
   `Added` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
---
--- Dumping data for table `history`
---
-
-INSERT INTO `history` (`id`, `First_Name`, `Middle_Name`, `Last_Name`, `Email`, `Section`, `Adviser`, `Strand`, `Purpose`, `Document`, `Certificate`, `Status`, `Added`) VALUES
-(9, 'Elijah', 'Calicdan', 'Mangentr', 'kozureokami80@gmail.com', 'Rossum', 'Jenny Castillo', 'TVL', 'Enrollment,Collage/University Admission,Transfer,Academic Purpose,Personal Purpose', 'Form 137/sf10', '', 'Accepted', '2026-02-14 12:08:23');
 
 -- --------------------------------------------------------
 
@@ -394,7 +389,7 @@ ALTER TABLE `facilities`
 -- AUTO_INCREMENT for table `history`
 --
 ALTER TABLE `history`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
 -- AUTO_INCREMENT for table `media`
@@ -424,7 +419,7 @@ ALTER TABLE `register`
 -- AUTO_INCREMENT for table `registrar`
 --
 ALTER TABLE `registrar`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
 -- AUTO_INCREMENT for table `research_papers`

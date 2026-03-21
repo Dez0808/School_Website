@@ -30,8 +30,8 @@
             --white: #ffffff;
             --off-white: #f8f9fa;
 
-            --font-heading: 'Cormorant Garamond', serif;
-            --font-body: 'Poppins', sans-serif;
+            --font-heading: 'Arial', serif;
+            --font-body: 'Arial', sans-serif;
 
             --space-xs: 0.5rem;
             --space-sm: 1rem;
@@ -768,10 +768,8 @@
                 });
             });
 
-            // Initialize timeline animation
             initTimelineAnimation();
 
-            // Initialize milestone cards animation
             initMilestoneAnimation();
         });
 
